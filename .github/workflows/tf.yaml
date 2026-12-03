@@ -4,5 +4,5 @@ on:
 
 jobs:
   terraform:
-    uses: ./.github/workflows/tf-caller.yml
+    uses: ./.github/workflows/tf-caller.yaml
     secrets: inherit

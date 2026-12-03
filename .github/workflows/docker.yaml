@@ -4,5 +4,5 @@ on:
 
 jobs:
   docker:
-    uses: ./.github/workflows/docker-caller.yml
+    uses: ./.github/workflows/docker-caller.yaml
     secrets: inherit
