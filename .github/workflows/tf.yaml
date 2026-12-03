@@ -1,0 +1,8 @@
+name: Terraform workflow callee
+on:
+  push:
+
+jobs:
+  terraform:
+    uses: ./.github/workflows/terraform-caller.yml
+    secrets: inherit

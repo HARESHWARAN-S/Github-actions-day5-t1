@@ -1,0 +1,8 @@
+name: Docker workflow callee
+on:
+  push:
+
+jobs:
+  docker:
+    uses: ./.github/workflows/docker-caller.yml
+    secrets: inherit
