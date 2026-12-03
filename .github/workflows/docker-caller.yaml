@@ -13,9 +13,9 @@ jobs:
         run: echo "${{ secrets.DOCKERHUB_PASSWORD }}" | docker login -u "${{ secrets.DOCKERHUB_UNAME }}" --password-stdin
 
       - name: Build Docker Image
-        run: docker build -t ${{ secrets.DOCKERHUB_UNAME }}/haresh-web-app:latest .
+        run: docker build -t ${{ secrets.DOCKERHUB_UNAME }}/haresh-web-app-new:latest .
 
       - name: Push Docker Image
-        run: docker push ${{ secrets.DOCKERHUB_UNAME }}/haresh-web-app:latest
+        run: docker push ${{ secrets.DOCKERHUB_UNAME }}/haresh-web-app-new:latest
 
 
